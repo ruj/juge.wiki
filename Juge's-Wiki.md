@@ -32,7 +32,7 @@ Name | Description | Usage | Aliases
 `4k` | Finds high quality NSFW content for you | `;4k` | `4knsfw` `hdnsfw` `hqnsfw`
 `ahegao` | Finds a ahegao for you | `;ahegao`
 `amateur` | Finds amateur NSFW for you | `;amateur`
-`anal` | Random picture of anal penetration | `;anal` | `;bumfun`
+`anal` | Random picture of anal penetration | `;anal` | `bumfun`
 `artsyporn` | Finds artsy porn for you | `;artsyporn` | `artsy`
 `asian` | Finds asians for you | `;asian`
 `ass` | Finds a random picture of ass | `;ass` | `butt` `booty` `buuts`
