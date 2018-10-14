@@ -50,7 +50,7 @@ Name | Description | Usage | Aliases
 `grool` | Finds grool for you | `;grool`
 `hentai` | Random image hentai | `;hentai`
 `lingerie` | Finds girls wearing lingerie for you | `;lingerie` | `thighhighs` `stockings`
-`milf` | Random image of a milf | `.milf`
+`milf` | Random image of a milf | `;milf`
 `monstergirl` | Finds monstergirls for you | `;monstergirl` | `mg` `monster`
 `neko` | Nekos! | `;nekos` | `catgirl` `nekomimi` `nekos`
 `petite`  | Random image of a petite | `;petite` | `tiny` `teen`
