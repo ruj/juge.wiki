@@ -66,7 +66,7 @@ Name | Description | Usage | Aliases
 `yuri` | Finds yuri for you | `;yuri` | `gl`
 `zr` | "Absolute Territory" (絶対領域, zettai ryouiki) | `;zr` | `zettairyouiki`
 
-### Developer [12]
+### DEVELOPER [12]
 Name | Description | Usage | Aliases
 ----------------|--------------|-------|-------
 `ban` | Ban user mentioned | `;ban [user] <reason>`
