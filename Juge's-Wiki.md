@@ -15,7 +15,7 @@
 ## INDEX
 
 - [General](#general-1)
-- [NSFW](#nsfw-34)
+- [NSFW](#nsfw-52)
 - [Developer](#developer-12)
 
 `<>` _Indicates an optional argument, you **do not need** to provide this for the command to work_              
@@ -26,7 +26,7 @@ Name | Description | Usage | Aliases
 ----------------|--------------|-------|-------
 `help` | All of **Juge's commands**                                             | `;help <command>`            | `h` `cmds` `commands`                  
 
-### NSFW [34]
+### NSFW [52]
 Name | Description | Usage | Aliases
 ----------------|--------------|-------|-------
 `4k` | Finds high quality NSFW content for you | `;4k` | `4knsfw` `hdnsfw` `hqnsfw`
@@ -42,27 +42,44 @@ Name | Description | Usage | Aliases
 `bondage` | Finds a random hentai bondage for you | `;bondage` | `hbondage` `hentaibondage`
 `boobs` | Show a random picture of boobs | `;boobs` | `boobies` `bobs`
 `cosplay` | Finds cosplay NSFW for you | `;cosplay` | `cos` `cplay`
+`danbooru` | Searches for images on Danbooru | `;danbooru <search query>` | `db`
 `dick` | Random image of dick | `;dick` | `penis`
+`e621` | Searches for images on e621 | `;e621 <search query>` | `e6`
 `ecchi` | Finds ecchi for you | `;ecchi`
 `feet` | Show a random picture of feet | `;feet` | `foot`
+`fuck` | FUCK! | `;fuck <user>` | `fok` `fck`
 `futa` | Finds futas for you | `;futa` | `futanari`
+`gelbooru` | Searches for images on Gelbooru | `;gelbooru <search query>` | `gb` 
 `gif` | Random gif NSFW | `;gif` | `gifnsfw` `gnsfw`
 `grool` | Finds grool for you | `;grool`
+`gtn` | Finds a GreenTeaNeko comic | `;gtn` | `nsfwcomics`
 `hentai` | Random image hentai | `;hentai`
+`hentaigif` | Finds hentai gifs for you | `;hentaigif` | `hgif`
+`hentaiirl` | Hentai! But depicts of real situations! | `;hentaiirl` | `irl` `hirl`
+`hypno` | Searches for images on Hypnohub | `;hypno <search query>` | `hypnohub` `hh`
+`konachan` | Searches for images on Konachan | `;konachan <search query>` | `kona` `kc` 
 `lingerie` | Finds girls wearing lingerie for you | `;lingerie` | `thighhighs` `stockings`
 `milf` | Random image of a milf | `;milf`
 `monstergirl` | Finds monstergirls for you | `;monstergirl` | `mg` `monster`
 `neko` | Nekos! | `;nekos` | `catgirl` `nekomimi` `nekos`
+`oppai` | Finds oppai for you | `;oppai` | `tiddy` `animetiddy`
+`paheal` | Searches for images on Paheal | `;paheal` | `ph`
+`paizuri` | Anime tiddy fuck...? | `;paizuri`
+`pantsu` | Finds pantsu for you | `;pantsu`
 `petite`  | Random image of a petite | `;petite` | `tiny` `teen`
+`pornhub` | Searches for gifs on `pornhub.com` | `;pornhub [search query]` | `phub`
 `public` | Random image in public | `;public`
 `pussy` | Random image of pussy | `;pussy` | `vagina`
-`rule34`  | Random image from `rule34.xxx` | `;rule34 <query search>` | `r34`
+`rule34`  | Searches for images on `rule34.xxx` | `;rule34 <search query>` | `r34`
 `snapchat` | Random image from snapchat | `;snapchat` | `snap`
 `squirt` | Random image of squirt | `;squirt`
 `sukebei` | Anime girls who've lost their clothing | `;sukebei`
+`tbib` | Searches for images on TBIB | `;tbib <search query>`
 `tentacle` | Finds tentacle porn for you | `;tentacle` | `shokushu` `tentai` `tentacles`
 `trap` | Finds traps for you | `;trap` | `traps` `traphentai`
 `uniform` | Random image of someone in uniform | `;uniform`
+`xbooru` | Searches for images on XBooru | `;xboory <search query>` | `xb`
+`yandere` | Searches for images on Yandere | `;yandere <search query>` | `yd`
 `yuri` | Finds yuri for you | `;yuri` | `gl`
 `zr` | "Absolute Territory" (絶対領域, zettai ryouiki) | `;zr` | `zettairyouiki`
 
