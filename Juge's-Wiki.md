@@ -96,13 +96,13 @@ Name | Description | Usage | Aliases
 Name | Description | Usage | Aliases
 ----------------|--------------|-------|-------
 `ban` | Ban user mentioned | `;ban [user] <reason>`
-`blacklist` | | `;blacklist` [add/remove] [user]` | `bl`
+`blacklist` | Add/Remove users in/from black list | `;blacklist [add/remove] [user]` | `bl`
 `eval` | Evaluates given code | `;eval [expression]` | `e`
 `kick` | Kick user mentioned | `;kick [user] <reason>`
 `ping` | Message response time | `;ping`
 `reboot` | Reboot system | `;reboot`
 `say` | _I'm not a machine!_ | `;say` | `sayd` `j` `juge` `repeat`        
-`serverlist` | | `;serverlist` | `servers` `slist` `sv` `guildlist`
+`serverlist` | List of servers where the bot is located | `;serverlist` | `servers` `slist` `sv` `guildlist`
 `setavatar` | Sets a new avatar | `;setavatar [image_url]` | `setav`
 `setnickname` | Sets a new nickname in the current guild       | `;setnickname [nickname]` | `setn`
 `setusername` | Sets a new username | `;setusername [username]` | `setun`
