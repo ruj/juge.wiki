@@ -96,7 +96,7 @@ Name | Description | Usage | Aliases
 Name | Description | Usage | Aliases
 ----------------|--------------|-------|-------
 `ban` | Ban user mentioned | `;ban [user] <reason>`
-`blacklist` | | `;blacklist [add|remove] [user]` | `bl`
+`blacklist` | | `;blacklist` [add/remove] [user]` | `bl`
 `eval` | Evaluates given code | `;eval [expression]` | `e`
 `kick` | Kick user mentioned | `;kick [user] <reason>`
 `ping` | Message response time | `;ping`
