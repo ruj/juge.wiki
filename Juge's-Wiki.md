@@ -10,13 +10,14 @@
 
 #### A loli pretty perverted with lots of photos for you spending a lot of time locked in your room.
 
-> Currently Juge is a **private project** that is only available on the [Interpol Favela](https://discord.io/interpol) server
+> Currently Juge is a **private project** but you can add it to your Discord server by clicking [here](https://tenasatupitsyn.github.io/juge/)!
 
 ## INDEX
 
 - [General](#general-1)
-- [NSFW](#nsfw-52)
-- [Developer](#developer-12)
+- [FUN](#fun-4)
+- [NSFW](#nsfw-53)
+- [Developer](#developer-14)
 
 `<>` _Indicates an optional argument, you **do not need** to provide this for the command to work_              
 `[]` _Indicates a required argument, you **need** to provide this for the command to work_
@@ -26,7 +27,15 @@ Name | Description | Usage | Aliases
 ----------------|--------------|-------|-------
 `help` | All of **Juge's commands**                                             | `;help <command>`            | `h` `cmds` `commands`                  
 
-### NSFW [52]
+### FUN [4]
+Name | Description | Usage | Aliases
+----------------|--------------|-------|-------
+`captcha` |  | `;captcha [user] [text]` |
+`lolice` |  | `;lolice <user>` |
+`ship` | Ships two users                                                     | `;ship [user1] [user2]` |                      
+`tweet` |  | `;tweet [twitter username w/o @] [text]` | `tt`
+
+### NSFW [53]
 Name | Description | Usage | Aliases
 ----------------|--------------|-------|-------
 `4k` | Finds high quality NSFW content for you | `;4k` | `4knsfw` `hdnsfw` `hqnsfw`
@@ -83,15 +92,17 @@ Name | Description | Usage | Aliases
 `yuri` | Finds yuri for you | `;yuri` | `gl`
 `zr` | "Absolute Territory" (絶対領域, zettai ryouiki) | `;zr` | `zettairyouiki`
 
-### DEVELOPER [12]
+### DEVELOPER [14]
 Name | Description | Usage | Aliases
 ----------------|--------------|-------|-------
 `ban` | Ban user mentioned | `;ban [user] <reason>`
+`blacklist` | | `;blacklist [add|remove] [user]` | `bl`
 `eval` | Evaluates given code | `;eval [expression]` | `e`
 `kick` | Kick user mentioned | `;kick [user] <reason>`
 `ping` | Message response time | `;ping`
 `reboot` | Reboot system | `;reboot`
 `say` | _I'm not a machine!_ | `;say` | `sayd` `j` `juge` `repeat`        
+`serverlist` | | `;serverlist` | `servers` `slist` `sv` `guildlist`
 `setavatar` | Sets a new avatar | `;setavatar [image_url]` | `setav`
 `setnickname` | Sets a new nickname in the current guild       | `;setnickname [nickname]` | `setn`
 `setusername` | Sets a new username | `;setusername [username]` | `setun`
