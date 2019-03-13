@@ -1,38 +1,44 @@
 <html>
   <header>
     <a href = 'https://discordapp.com/oauth2/authorize?client_id=533759086886387712&permissions=1007020151&scope=bot'>
-      <img align="right" src="https://cdn.discordapp.com/avatars/471089130227630080/400a6898235c53b971f950b816f5c3ca.jpg?size=2048" height="330">
+      <img align="right" src="https://cdn.discordapp.com/avatars/533759086886387712/5f667026a9a3a4133215c96011d8b7c8.png?size=2048" height="330">
     </a>
 
 <h1> JUGE <a href = 'https://discordapp.com/oauth2/authorize?client_id=533759086886387712&permissions=1007020151&scope=bot'>
   <img src="https://imgur.com/vH3QBkp.png" height="25">
 </a></h1>
 
-#### A loli pretty perverted with lots of photos for you spending a lot of time locked in your room.
+#### A mechanical loli made to satisfy your desires and make lots of memes.
 
-> Currently Juge is a **private project** but you can add it to your Discord server by clicking [here](https://tenasatupitsyn.github.io/juge/)!
+> Currently this project is no longer private and you can make use of it **[here](https://github.com/tenasatupitsyn/juge)** and going to the main page of the repository or going to the **[interpol favela](https://discord.gg/YMUKZMN)** to see Juge doing his work.
 
 ## INDEX
 
-- [General](#general-1)
-- [FUN](#fun-4)
+- [UTILITY](#utility-3)
+- [FUN](#fun-7)
 - [NSFW](#nsfw-53)
-- [Developer](#developer-14)
+- [SUPPORTERS](#supporters-13)
+- [DEVELOPER](#developer-11)
 
 `<>` _Indicates an optional argument, you **do not need** to provide this for the command to work_              
 `[]` _Indicates a required argument, you **need** to provide this for the command to work_
 
-### GENERAL [1]
+### UTILITY [3]
 Name | Description | Usage | Aliases
 ----------------|--------------|-------|-------
 `help` | All of **Juge's commands**                                             | `;help <command>`            | `h` `cmds` `commands`                  
+`invite` |  | `;invite` |
+`toggle` | Enables or disables NSFW of the current channel | `;toggle <enable\|disable>` | `togglensfw` `setnsfw`
 
-### FUN [4]
+### FUN [7]
 Name | Description | Usage | Aliases
 ----------------|--------------|-------|-------
 `captcha` |  | `;captcha [user] [text]` |
+`cuck` |  | `;cuck <user>` | `corno`
+`gay` |  | `;gay <user>` | `gai`
 `lolice` |  | `;lolice <user>` |
-`ship` | Ships two users                                                     | `;ship [user1] [user2]` |                      
+`rip` |  | `;rip <user>` | `restinpeace`
+`ship` | Ships two users                                                     | `;ship [first user] [second user]` |                      
 `tweet` |  | `;tweet [twitter username w/o @] [text]` | `tt`
 
 ### NSFW [53]
@@ -76,10 +82,10 @@ Name | Description | Usage | Aliases
 `paizuri` | Anime tiddy fuck...? | `;paizuri`
 `pantsu` | Finds pantsu for you | `;pantsu`
 `petite`  | Random image of a petite | `;petite` | `tiny` `teen`
-`pornhub` | Searches for gifs on `pornhub.com` | `;pornhub [search query]` | `phub`
 `public` | Random image in public | `;public`
 `pussy` | Random image of pussy | `;pussy` | `vagina`
 `rule34`  | Searches for images on `rule34.xxx` | `;rule34 <search query>` | `r34`
+`search` | Searches for videos/gifs on `pornhub.com` or `sex.com` | `;search [driver] [search query]`
 `snapchat` | Random image from snapchat | `;snapchat` | `snap`
 `squirt` | Random image of squirt | `;squirt`
 `sukebei` | Anime girls who've lost their clothing | `;sukebei`
@@ -92,20 +98,34 @@ Name | Description | Usage | Aliases
 `yuri` | Finds yuri for you | `;yuri` | `gl`
 `zr` | "Absolute Territory" (絶対領域, zettai ryouiki) | `;zr` | `zettairyouiki`
 
-### DEVELOPER [14]
+### SUPPORTERS [13]
 Name | Description | Usage | Aliases
 ----------------|--------------|-------|-------
 `ban` | Ban user mentioned | `;ban [user] <reason>`
-`blacklist` | Add/Remove users in/from black list | `;blacklist [add/remove] [user]` | `bl`
-`eval` | Evaluates given code | `;eval [expression]` | `e`
+`channel` |  | `;channel <channel>`
+`channelslist` |  | `;channelslist <guild>` | `channels` `clist` `ch`
 `kick` | Kick user mentioned | `;kick [user] <reason>`
+`memberslist` |  | `;memberslist <guild>` | `members` `mlist` `ml`
 `ping` | Message response time | `;ping`
+`role` | Responds with detailed information on a role | `;role [role]`
+`roleslist` |  | `;roleslist <guild>` | `roles` `rlist` `rl`
+`server` | Shows some in-depth description for your server | `;server <guild>` | `serverinfo` `sinfo` `guild` `sv`
+`serverslist` |  | `;serverslist` | `servers` `slist` `guildslsit` `guilds` `glist`
+`stats` | Gets statistics | `;stats` | `sa` `botinfo` `info`
+`uptime` | Time the system is awake | `;uptime` | `up`
+`user` | Shows details about a user | `;user <user>` | `uinfo` `userinfo` `member` `memberinfo` `whois` `profile`
+
+### DEVELOPER [11]
+Name | Description | Usage | Aliases
+----------------|--------------|-------|-------
+`blacklist` | Add/Remove users in/from black list | `;blacklist [add\|remove] [user]` | `bl`
+`createinvite` |  | `;createinvite [channel]` | `guildinvite` `cinvite` `ginvite`
+`echo` |  | `;echo [channel] <file\|embed> [text]`
+`eval` | Evaluates given code | `;eval [expression]` | `e`
+`leaveguild` |  | `;leaveguild [guild]` | `leave` `lguild` `lserver` `leaveserver`
 `reboot` | Reboot system | `;reboot`
 `say` | _I'm not a machine!_ | `;say` | `sayd` `j` `juge` `repeat`        
-`serverlist` | List of servers where the bot is located | `;serverlist` | `servers` `slist` `sv` `guildlist`
-`setavatar` | Sets a new avatar | `;setavatar [image_url]` | `setav`
+`setavatar` | Sets a new avatar | `;setavatar [image url]` | `setav`
 `setnickname` | Sets a new nickname in the current guild       | `;setnickname [nickname]` | `setn`
 `setusername` | Sets a new username | `;setusername [username]` | `setun`
 `shutdown` | Shuts down | `;shutdown`
-`stats` | Gets statistics | `;stats` | `botinfo` `info`
-`uptime` | Time the system is awake | `;uptime` | `up`
