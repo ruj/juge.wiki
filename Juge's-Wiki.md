@@ -1,12 +1,10 @@
 <html>
   <header>
-    <a href = 'https://discordapp.com/oauth2/authorize?redirect_uri=https%3A%2F%2Ftenasatupitsyn.github.io%2Fjuge%2F&response_type=code&permissions=1007020151&client_id=533759086886387712&scope=bot
-'>
+    <a href = 'https://discordapp.com/oauth2/authorize?redirect_uri=https%3A%2F%2Ftenasatupitsyn.github.io%2Fjuge%2F&response_type=code&permissions=1007020151&client_id=533759086886387712&scope=bot'>
       <img align="right" src="https://cdn.discordapp.com/avatars/533759086886387712/5f667026a9a3a4133215c96011d8b7c8.png?size=2048" height="330">
     </a>
 
-<h1> JUGE <a href = 'https://discordapp.com/oauth2/authorize?redirect_uri=https%3A%2F%2Ftenasatupitsyn.github.io%2Fjuge%2F&response_type=code&permissions=1007020151&client_id=533759086886387712&scope=bot
-'>
+<h1> JUGE <a href = 'https://discordapp.com/oauth2/authorize?redirect_uri=https%3A%2F%2Ftenasatupitsyn.github.io%2Fjuge%2F&response_type=code&permissions=1007020151&client_id=533759086886387712&scope=bot'>
   <img src="https://imgur.com/vH3QBkp.png" height="25">
 </a></h1>
 
