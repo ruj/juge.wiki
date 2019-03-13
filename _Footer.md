@@ -1,1 +1,1 @@
-Project associated with **[bbb333replacement](mailto:contacto@bbb333.gq)**, all rights reserved © 2018
+Project associated with **[bbb333replacement](mailto:contacto@bbb333.gq)**, all rights reserved © 2019
