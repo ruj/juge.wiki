@@ -1,1 +1,1 @@
-Project associated with **[bbb333replacement](mailto:contacto@bbb333.gq)**, all rights reserved © 2019
+Project associated with <a href="mailto:contacto@mauinferno.gq"><b>mauinferno</b></a>, all rights reserved © 2019
