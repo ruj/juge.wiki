@@ -1,1 +1,1 @@
-Project associated with <a href="mailto:contacto@mauinferno.gq"><b>mauinferno</b></a>, all rights reserved © 2019
+Project associated with <a href="#"><b>TentacleSoft</b></a>, all rights reserved © 2020
